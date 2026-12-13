@@ -57,7 +57,7 @@ const CERTIFICATES = [
 
     contactEmail: "preethamgandepalli2006@gmail.com",
     whatsappUrl: "https://wa.me/918919990149",
-    typingWords: ["Software Developer", "Python Programmer", "Freelance Web Developer", "Computer Science Student"]
+    typingWords: ['Software Developer | Web Development & Data Analytics']
   };
 
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
@@ -310,7 +310,7 @@ const CERTIFICATES = [
      - No token or credential is used. Only public data is requested.
      ========================================================= */
   (function GitHubSync() {
-    var GITHUB_USER = "preethamgandepalli2006-source";
+    var GITHUB_USER = "Preetham-1536";
     var API_URL = "https://api.github.com/users/" + GITHUB_USER + "/repos";
     var USER_URL = "https://api.github.com/users/" + GITHUB_USER;
     var PROFILE_URL = "https://github.com/" + GITHUB_USER;
@@ -714,7 +714,7 @@ const CERTIFICATES = [
             repos = raw.filter(isPublicRepo).map(normalizeRepo);
           } catch (e) { /* keep the first result */ }
         }
-        repos = repos.filter(function (r) { return r.name.toLowerCase() !== GITHUB_USER.toLowerCase() + '.github.io'; }); var sig = signatureOf(repos);
+        repos = repos.filter(function (r) { return r.name.toLowerCase() !== 'preethamgandepalli2006-source.github.io' && r.name.toLowerCase() !== GITHUB_USER.toLowerCase() + '.github.io'; }); var sig = signatureOf(repos);
         var first = state.repos === null;
         var changed = sig !== state.signature;
 
